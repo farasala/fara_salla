@@ -41,7 +41,7 @@ button { font: inherit; color: inherit; border: 0; background: none; padding: 0;
 .typed { display: block; min-height: .98em; color: var(--red); white-space: nowrap; }
 .typed::after { content: ''; display: inline-block; width: .055em; height: .8em; margin-left: .05em; vertical-align: -.06em; background: var(--white); }
 .typed.done::after { display: none; }
-.hero-head { grid-area: 1 / 2 / 6 / 3; justify-self: center; width: min(100%, 450px, calc((100svh - 260px) * .77)); min-width: 300px; align-self: center; position: relative; z-index: 1; }
+.hero-head { grid-area: 1 / 2 / 6 / 3; justify-self: center; width: min(100%, 490px, calc((100svh - 260px) * .84)); min-width: 320px; align-self: center; position: relative; z-index: 1; }
 .hero-head canvas { position: absolute; left: 50%; top: 50%; width: 150%; height: 150%; max-width: none; transform: translate(-50%, -50%); opacity: 0; pointer-events: none; }
 .hero-head img { width: 100%; max-width: 600px; height: auto; margin: 0 auto; }
 .hero-head.live canvas { opacity: 1; }
@@ -116,7 +116,7 @@ dialog .ctl { display: flex; gap: 8px; margin-left: auto; }
   .cols { column-count: 3; }
   .hero .wrap { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; min-height: 0; padding-top: 104px; }
   .hero h1 { grid-area: 1 / 1; font-size: clamp(36px, 10.6vw, 92px); }
-  .hero-head { grid-area: 2 / 1; width: min(72%, 385px); min-width: 0; margin: 30px auto 0; }
+  .hero-head { grid-area: 2 / 1; width: min(80%, 425px); min-width: 0; margin: 30px auto 0; }
   .intro { grid-area: 3 / 1; margin-top: 48px; } .intro p { max-width: none; font-size: 19px; }
   .stats { grid-area: 4 / 1; justify-content: space-between; gap: 16px; margin-top: 34px; } .stats dt { font-size: 15px; }
   .about, .foot .top { grid-template-columns: minmax(0, 1fr); }
