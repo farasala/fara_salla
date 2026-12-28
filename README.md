@@ -6,7 +6,8 @@
 
 ## Как устроен
 
-Обычная статика без сборки и зависимостей, всё лежит в `public/`:
+Обычная статика без сборки и зависимостей, всё лежит в корне
+репозитория:
 
 ```
 index.html    разметка, тексты и список работ
@@ -21,19 +22,20 @@ fonts/        Onest, вариативный
 ## Запуск
 
 ```bash
-python3 -m http.server 8000 -d public
+python3 -m http.server 8000
 ```
 
 ## Как добавить работу
 
-Скопируйте в `public/index.html` любую кнопку `class="tile"` в нужном разделе и
+Скопируйте в `index.html` любую кнопку `class="tile"` в нужном разделе и
 поменяйте `data-title`, `data-tools`, картинку и подпись. У ролика ещё
 `data-video`. Файлы положите в `img/` или `video/`.
 
 ## Деплой
 
-При каждом пуше в `main` `.github/workflows/deploy.yml` выкладывает `public/`
-на GitHub Pages. В **Settings → Pages → Source** должно стоять **GitHub Actions**.
+Пуш в `main` обновляет сайт на GitHub Pages. Файлы лежат в корне, поэтому
+работают оба варианта **Settings → Pages → Source**: и ветка `main`, и
+GitHub Actions. `.nojekyll` отключает обработку Jekyll, не удаляйте его.
 
 ## Контакты
 
